@@ -1,0 +1,5103 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2025-02-23T23:55:00.000Z",
+  "__export_source": "insomnia.desktop.app:v10.3.1",
+  "resources": [
+    {
+      "_id": "req_c71dd0755cbc4b3ea031a0e5a671be9b",
+      "parentId": "fld_b46f9ea3539a49ee85b0de05c5a10e93",
+      "modified": 1739934780139,
+      "created": 1739934759398,
+      "url": "{{BASE_URL}}/communities/:id/members",
+      "name": "Listar Membros da Comunidade",
+      "description": "Lista todos os membros de uma comunidade específica",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_53ab97e02ee54479b083bd8b1f5f547d"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_6d6d8e51ad48481d920fa384d7d5cb24"
+        },
+        {
+          "id": "pair_245e49829a7a48b5a80493b507723d0c",
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739931484958,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_b46f9ea3539a49ee85b0de05c5a10e93",
+      "parentId": "fld_7ef5b659a3774642b865cfcaeac019fe",
+      "modified": 1739931493173,
+      "created": 1739931470782,
+      "name": "👥 Membros",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739931470782,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "fld_7ef5b659a3774642b865cfcaeac019fe",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739934878753,
+      "created": 1739851515240,
+      "name": "🏘️ Comunidades",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515240,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "parentId": null,
+      "modified": 1738009751420,
+      "created": 1738009751420,
+      "name": "ArcadeLunar",
+      "description": "",
+      "scope": "collection",
+      "_type": "workspace"
+    },
+    {
+      "_id": "req_72a8268002fb416c829a65522de7688f",
+      "parentId": "fld_b46f9ea3539a49ee85b0de05c5a10e93",
+      "modified": 1739934836006,
+      "created": 1739934822016,
+      "url": "{{BASE_URL}}/communities/my-communities",
+      "name": "Minhas Comunidades",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_53ab97e02ee54479b083bd8b1f5f547d"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_6d6d8e51ad48481d920fa384d7d5cb24"
+        },
+        {
+          "id": "pair_245e49829a7a48b5a80493b507723d0c",
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739931484908,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_d110327e40d34ce9ab0b3f69031396db",
+      "parentId": "fld_b46f9ea3539a49ee85b0de05c5a10e93",
+      "modified": 1739934763663,
+      "created": 1739932233481,
+      "url": "{{BASE_URL}}/communities/:id/join",
+      "name": "Entrar na Comunidade",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_53ab97e02ee54479b083bd8b1f5f547d"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_6d6d8e51ad48481d920fa384d7d5cb24"
+        },
+        {
+          "id": "pair_245e49829a7a48b5a80493b507723d0c",
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739931484858,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_bfceba973204452ba154ad3d329b6b8a",
+      "parentId": "fld_b46f9ea3539a49ee85b0de05c5a10e93",
+      "modified": 1739932660284,
+      "created": 1739931367572,
+      "url": "{{BASE_URL}}/communities/:id/members/:id/role",
+      "name": "Alterar Cargo do Membro",
+      "description": "",
+      "method": "PATCH",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"newRole\": \"CO_ADMIN\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_53ab97e02ee54479b083bd8b1f5f547d"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_6d6d8e51ad48481d920fa384d7d5cb24"
+        },
+        {
+          "id": "pair_245e49829a7a48b5a80493b507723d0c",
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739931484758,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_ef3bcb6e9e62469a87299b5dfc2ca121",
+      "parentId": "fld_7ef5b659a3774642b865cfcaeac019fe",
+      "modified": 1739931865799,
+      "created": 1739852178245,
+      "url": "{{BASE_URL}}/communities",
+      "name": "Listar Comunidades",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_0db2d3a6314c44e8a717f96aea726956"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_6d6d8e51ad48481d920fa384d7d5cb24"
+        },
+        {
+          "id": "pair_245e49829a7a48b5a80493b507723d0c",
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739851637906,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_257cbffac5ed49a0b1ac3d64a7d9f5a3",
+      "parentId": "fld_7ef5b659a3774642b865cfcaeac019fe",
+      "modified": 1739932713774,
+      "created": 1739852308368,
+      "url": "{{BASE_URL}}/communities/:id",
+      "name": "Ver Comunidade",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_4542f94db42146b0b5b27f73fb2d7294"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_6d6d8e51ad48481d920fa384d7d5cb24"
+        },
+        {
+          "id": "pair_245e49829a7a48b5a80493b507723d0c",
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739851637806,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_3a95de1dd6fa43969f711e20c583e41f",
+      "parentId": "fld_7ef5b659a3774642b865cfcaeac019fe",
+      "modified": 1739931896112,
+      "created": 1739851637706,
+      "url": "{{BASE_URL}}/communities",
+      "name": "Criar Comunidade",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"Comunidade de Teste\",\n  \"description\": \"Uma descrição opcional\",\n  \"imageUrl\": \"https://example.com/image.jpg\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_10ba9ae9fefd420a955a5f8c58f02b28"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_6d6d8e51ad48481d920fa384d7d5cb24"
+        },
+        {
+          "id": "pair_245e49829a7a48b5a80493b507723d0c",
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739851637706,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_eb702c4b3b1d44be8c7640b490382997",
+      "parentId": "fld_7ef5b659a3774642b865cfcaeac019fe",
+      "modified": 1739931831689,
+      "created": 1739852340904,
+      "url": "{{BASE_URL}}/communities/:id",
+      "name": "Editar Comunidade",
+      "description": "",
+      "method": "PATCH",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"Comunidade de Test22\",\n  \"description\": \"Uma descrição opcional\",\n  \"imageUrl\": \"https://example.com/image.jpg\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_4ecb748c779d48ec977b6ef15c5263f7"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_6d6d8e51ad48481d920fa384d7d5cb24"
+        },
+        {
+          "id": "pair_245e49829a7a48b5a80493b507723d0c",
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739831594961.5,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_512e7d9d45d0480380456fa2b9ecbbb3",
+      "parentId": "fld_7ef5b659a3774642b865cfcaeac019fe",
+      "modified": 1739852676036,
+      "created": 1739852594513,
+      "url": "{{BASE_URL}}/communities/:id",
+      "name": "Deletar Comunidade",
+      "description": "",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_6d6d8e51ad48481d920fa384d7d5cb24"
+        },
+        {
+          "id": "pair_245e49829a7a48b5a80493b507723d0c",
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739821574394.25,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_770e93df80534c6cb8ed4153156254ac",
+      "parentId": "fld_c3efc0ee30d0465499bdd03fb9ab2acc",
+      "modified": 1739811625122,
+      "created": 1739811553827,
+      "url": "{{BASE_URL}}/posts/feed/community/",
+      "name": "Feed da Comunidade",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739811553827,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_c3efc0ee30d0465499bdd03fb9ab2acc",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739810591248,
+      "created": 1739810591248,
+      "name": "📰 Feed",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739810591248,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_5e3c69af6b2548098e1c8759c4535b17",
+      "parentId": "fld_c3efc0ee30d0465499bdd03fb9ab2acc",
+      "modified": 1739811594407,
+      "created": 1739811573919,
+      "url": "{{BASE_URL}}/posts/feed/personalized",
+      "name": "Feed Personalizado",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739811073702.5,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_feed_user_12345",
+      "parentId": "fld_c3efc0ee30d0465499bdd03fb9ab2acc",
+      "modified": 1740266060000,
+      "created": 1740266060000,
+      "url": "{{BASE_URL}}/posts/feed/user/:id",
+      "name": "Feed do Usuário",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266060000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_4f66bb4c6b9444ffb1272071f930793b",
+      "parentId": "fld_c3efc0ee30d0465499bdd03fb9ab2acc",
+      "modified": 1739811504334,
+      "created": 1739810593578,
+      "url": "{{BASE_URL}}/posts/feed/global",
+      "name": "Feed Global",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739810593578,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_b3cd646163f740dcb5a7a711d769efc1",
+      "parentId": "fld_30e96e7538364b42b0378c5c3be75e62",
+      "modified": 1739805104204,
+      "created": 1739805073064,
+      "url": "{{BASE_URL}}/posts/:id/comments",
+      "name": "Ver Comentários do Post",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739805073064,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_30e96e7538364b42b0378c5c3be75e62",
+      "parentId": "fld_60832723ad9f4035aa073a41710656fa",
+      "modified": 1739803474658,
+      "created": 1739803474658,
+      "name": "💬 Comentários",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739803474658,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "fld_60832723ad9f4035aa073a41710656fa",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739800685623,
+      "created": 1739800685623,
+      "name": "📝 Posts",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739800685623,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_c757133d888649f2adb586f4725ce8da",
+      "parentId": "fld_30e96e7538364b42b0378c5c3be75e62",
+      "modified": 1739805206482,
+      "created": 1739805138313,
+      "url": "{{BASE_URL}}/posts/:id/comments",
+      "name": "Comentar Post",
+      "description": "Criar comentário em um post",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n\t\"content\": \"Ótimo post! Muito interessante.\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_comment"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739804482348.5,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_52014ddd992e4ce4b4930e11e0caab3f",
+      "parentId": "fld_30e96e7538364b42b0378c5c3be75e62",
+      "modified": 1739805270612,
+      "created": 1739805213258,
+      "url": "{{BASE_URL}}/posts/comments/:id",
+      "name": "Deletar Comentário (SEGURO)",
+      "description": "Deletar comentário - só funciona se for seu comentário",
+      "method": "DELETE",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_delete_comment"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739804482248.5,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_a42f10013abd4eadacd9bdcf9cd65758",
+      "parentId": "fld_0f66eaa6d44a4201b2b7624a02cdfbff",
+      "modified": 1739804543508,
+      "created": 1739803891633,
+      "url": "{{BASE_URL}}/posts/:id/likes",
+      "name": "Ver Curtidas do Post",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739803891633,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_0f66eaa6d44a4201b2b7624a02cdfbff",
+      "parentId": "fld_60832723ad9f4035aa073a41710656fa",
+      "modified": 1739805088303,
+      "created": 1739803468859,
+      "name": "❤️ Curtidas",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739803468859,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_7920cad7a0cb42998315207e2bebe4ba",
+      "parentId": "fld_0f66eaa6d44a4201b2b7624a02cdfbff",
+      "modified": 1739804355629,
+      "created": 1739803971117,
+      "url": "{{BASE_URL}}/posts/:id/like",
+      "name": "Curtir Post",
+      "description": "Curtir um post - retorna contagem de likes",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_like"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739803597152,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_b027a9bcaa254a41a53b3b42a8625a3c",
+      "parentId": "fld_0f66eaa6d44a4201b2b7624a02cdfbff",
+      "modified": 1739805262196,
+      "created": 1739805015587,
+      "url": "{{BASE_URL}}/posts/:id/like",
+      "name": "Descurtir Post",
+      "description": "Descurtir um post - retorna contagem de likes",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739803449911.5,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_1f2277414efb43ab8cf63cd9d1e1ee7d",
+      "parentId": "fld_60832723ad9f4035aa073a41710656fa",
+      "modified": 1739804222517,
+      "created": 1739802153175,
+      "url": "{{BASE_URL}}/posts",
+      "name": "Listar Posts",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739803302671,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_70a927993f504731bceabed7217d53bf",
+      "parentId": "fld_60832723ad9f4035aa073a41710656fa",
+      "modified": 1739804866035,
+      "created": 1739803302571,
+      "url": "{{BASE_URL}}/posts/:id",
+      "name": "Ver Post",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739803302571,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_ae0a88dfb18248bea34ff0b653322a58",
+      "parentId": "fld_my_posts_folder_12345",
+      "modified": 1740265908699,
+      "created": 1739802117272,
+      "url": "{{BASE_URL}}/posts/create",
+      "name": "Criar Meu Post",
+      "description": "Criar novo post do usuário logado",
+      "method": "POST",
+      "body": {
+        "mimeType": "multipart/form-data",
+        "params": [
+          {
+            "id": "pair_9919f31c175f43af9efffd52611861a6",
+            "name": "title",
+            "value": "Meu Novo Post",
+            "description": "",
+            "disabled": false
+          },
+          {
+            "id": "pair_29264c1009d14304a793b90efaa7b1e0",
+            "name": "image",
+            "value": "",
+            "description": "",
+            "disabled": false,
+            "type": "file",
+            "fileName": ""
+          },
+          {
+            "id": "pair_573bb67912734b688f461f5f365c0d48",
+            "name": "body",
+            "value": "Conteúdo do meu post",
+            "description": "",
+            "disabled": false
+          },
+          {
+            "id": "pair_2b197840e18d4ea2824aa2a3be09d0aa",
+            "name": "textAlign",
+            "value": "left",
+            "description": "",
+            "disabled": false
+          },
+          {
+            "id": "pair_d419f1363f564762948befc658215129",
+            "name": "textColor",
+            "value": "#FFFFFF",
+            "description": "",
+            "disabled": false
+          },
+          {
+            "id": "pair_1758dc0892594ec4800c0106c1453f24",
+            "name": "isItalic",
+            "value": "false",
+            "description": "",
+            "disabled": false,
+            "type": "text",
+            "multiline": false
+          },
+          {
+            "id": "pair_community_id_optional",
+            "name": "communityId",
+            "value": "",
+            "description": "ID da comunidade (opcional)",
+            "disabled": true
+          }
+        ]
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "multipart/form-data"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_create_post"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739802119349,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_my_posts_folder_12345",
+      "parentId": "fld_60832723ad9f4035aa073a41710656fa",
+      "modified": 1740266300000,
+      "created": 1740266300000,
+      "name": "👤 Meus Posts",
+      "description": "Gerenciamento dos posts do usuário logado",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1740266300000,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_my_posts_list_12345",
+      "parentId": "fld_my_posts_folder_12345",
+      "modified": 1740266301000,
+      "created": 1740266301000,
+      "url": "{{BASE_URL}}/posts/my-posts",
+      "name": "Listar Meus Posts",
+      "description": "Listar posts do usuário logado com paginação",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [
+        {
+          "id": "pair_my_posts_page",
+          "name": "page",
+          "value": "1",
+          "description": "Número da página",
+          "disabled": false
+        },
+        {
+          "id": "pair_my_posts_pagesize",
+          "name": "pageSize",
+          "value": "10",
+          "description": "Itens por página",
+          "disabled": false
+        }
+      ],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_my_posts_header_1"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_my_posts_header_2"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_my_posts_header_3"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266301000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_update_my_post_12345",
+      "parentId": "fld_my_posts_folder_12345",
+      "modified": 1740266302000,
+      "created": 1740266302000,
+      "url": "{{BASE_URL}}/posts/my-posts/:id",
+      "name": "Editar Meu Post",
+      "description": "Editar post específico do usuário logado",
+      "method": "PATCH",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"title\": \"Título Atualizado\",\n  \"body\": \"Conteúdo atualizado do post\",\n  \"textColor\": \"#FF0000\",\n  \"textAlign\": \"center\",\n  \"isItalic\": true\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_update_my_post_header_1"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_update_my_post_header_2"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_update_my_post_header_3"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266302000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_my_post_12345",
+      "parentId": "fld_my_posts_folder_12345",
+      "modified": 1740266303000,
+      "created": 1740266303000,
+      "url": "{{BASE_URL}}/posts/my-posts/:id",
+      "name": "Deletar Meu Post",
+      "description": "Deletar post específico do usuário logado",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_delete_my_post_header_1"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_delete_my_post_header_2"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_delete_my_post_header_3"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266303000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_user_posts_folder_12345",
+      "parentId": "fld_60832723ad9f4035aa073a41710656fa",
+      "modified": 1740266310000,
+      "created": 1740266310000,
+      "name": "🔍 Posts de Usuário",
+      "description": "Visualizar posts de usuários específicos",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1740266310000,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_user_posts_12345",
+      "parentId": "fld_user_posts_folder_12345",
+      "modified": 1740266311000,
+      "created": 1740266311000,
+      "url": "{{BASE_URL}}/posts/user/:userId",
+      "name": "Posts de Usuário Específico",
+      "description": "Ver posts de outro usuário com paginação",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [
+        {
+          "id": "pair_user_posts_page",
+          "name": "page",
+          "value": "1",
+          "description": "Número da página",
+          "disabled": false
+        },
+        {
+          "id": "pair_user_posts_pagesize",
+          "name": "pageSize",
+          "value": "10",
+          "description": "Itens por página",
+          "disabled": false
+        }
+      ],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_user_posts_header_1"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_user_posts_header_2"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_user_posts_header_3"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266311000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_general_posts_folder_12345",
+      "parentId": "fld_60832723ad9f4035aa073a41710656fa",
+      "modified": 1740266320000,
+      "created": 1740266320000,
+      "name": "🔧 Posts Gerais (SEGURO)",
+      "description": "CRUD básico de posts com validação de propriedade",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1740266320000,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_1f2277414efb43ab8cf63cd9d1e1ee7d",
+      "parentId": "fld_general_posts_folder_12345",
+      "modified": 1739804222517,
+      "created": 1739802153175,
+      "url": "{{BASE_URL}}/posts/all",
+      "name": "Listar Todos os Posts",
+      "description": "Lista todos os posts da plataforma",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_all_posts"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739803302671,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_70a927993f504731bceabed7217d53bf",
+      "parentId": "fld_general_posts_folder_12345",
+      "modified": 1739804866035,
+      "created": 1739803302571,
+      "url": "{{BASE_URL}}/posts/:id",
+      "name": "Ver Post Específico",
+      "description": "Ver post com contexto do usuário logado (se curtiu, etc.)",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_view_post"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739803302571,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_7dbe3c52d43f47af92f5eedded37a99e",
+      "parentId": "fld_general_posts_folder_12345",
+      "modified": 1739803371793,
+      "created": 1739803352570,
+      "url": "{{BASE_URL}}/posts/:id",
+      "name": "Editar Post (SEGURO)",
+      "description": "Editar post - só funciona se for seu post",
+      "method": "PATCH",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"title\": \"Título Editado\",\n  \"body\": \"Conteúdo editado\",\n  \"textColor\": \"#00FF00\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_edit_post"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739802006823,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_a4958b360cd045b19c70281708d5c9ea",
+      "parentId": "fld_general_posts_folder_12345",
+      "modified": 1739803398376,
+      "created": 1739803383209,
+      "url": "{{BASE_URL}}/posts/delete/:id",
+      "name": "Deletar Post (SEGURO)",
+      "description": "Deletar post - só funciona se for seu post",
+      "method": "DELETE",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_delete_post"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739801950660,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_share_post_12345",
+      "parentId": "fld_general_posts_folder_12345",
+      "modified": 1740266330000,
+      "created": 1740266330000,
+      "url": "{{BASE_URL}}/posts/:id/share",
+      "name": "Obter Link Compartilhável",
+      "description": "Obter link para compartilhar o post",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_share_post_header_1"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_share_post_header_2"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_share_post_header_3"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266330000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_af5f05c12de74797bc32c0bc47f48b8c",
+      "parentId": "fld_89be09c5b515451799437be3fc1e3a08",
+      "modified": 1739801925373,
+      "created": 1739801894497,
+      "url": "{{BASE_URL}}/follow/:id/following",
+      "name": "Ver Seguindo",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739801894497,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_89be09c5b515451799437be3fc1e3a08",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739810599607,
+      "created": 1739682629513,
+      "name": "👥 Seguir",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739682629513,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_be97f2dc2d794cc896e5599fd0dfca6d",
+      "parentId": "fld_89be09c5b515451799437be3fc1e3a08",
+      "modified": 1739801922695,
+      "created": 1739682632778,
+      "url": "{{BASE_URL}}/follow/:id/followers",
+      "name": "Ver Seguidores",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739801120232,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_9175097ca7c94b73886f10411282eb02",
+      "parentId": "fld_89be09c5b515451799437be3fc1e3a08",
+      "modified": 1739801302944,
+      "created": 1739801120132,
+      "url": "{{BASE_URL}}/follow/:id/follow/:id",
+      "name": "Seguir Usuário",
+      "description": "",
+      "method": "POST",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739801120132,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_follow_mutual_12345",
+      "parentId": "fld_89be09c5b515451799437be3fc1e3a08",
+      "modified": 1740266070000,
+      "created": 1740266070000,
+      "url": "{{BASE_URL}}/follow/:userId/mutual-followers",
+      "name": "Ver Seguidores Mútuos",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266070000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_f686f1e399ea410dbc439e532db37188",
+      "parentId": "fld_89be09c5b515451799437be3fc1e3a08",
+      "modified": 1739801348926,
+      "created": 1739801305203,
+      "url": "{{BASE_URL}}/follow/:id/unfollow/:id",
+      "name": "Parar de Seguir",
+      "description": "",
+      "method": "DELETE",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739682632678,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_86698994d7f249aab5c9836988027c1c",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1740188870511,
+      "created": 1739593446568,
+      "url": "{{BASE_URL}}/users/:id",
+      "name": "Ver Usuário",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1739593446568,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_80399c04d079413e98155f9d5f035aab",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1738009756244,
+      "created": 1738009756244,
+      "name": "👤 Usuários",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1738009756244,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_e58c12ec574847fb808e2557069afdd3",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1739804345988,
+      "created": 1738206870188,
+      "url": "{{BASE_URL}}/users",
+      "name": "Listar Usuários",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.0"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738206870188,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_auth_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739851515240,
+      "created": 1739851515240,
+      "name": "🔐 Autenticação",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515250,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_e12ab97036af491bbcf487d9ba7ee534",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1739932313495,
+      "created": 1738199627436,
+      "url": "{{BASE_URL}}/auth/verify-email",
+      "name": "Verificar Email",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n\t\"email\": \"calvinranger15@gmail.com\",\n\t\"verificationCode\": \"637583\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.0"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738199627436,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_d641656742894d128bc439b8b40bf0dd",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1740268491165,
+      "created": 1738030184945,
+      "url": "{{BASE_URL}}/users/:id/profile",
+      "name": "Upload de Imagens do Perfil",
+      "description": "Upload de imagem de perfil e banner (apenas arquivos, sem campos de texto)",
+      "method": "PUT",
+      "body": {
+        "mimeType": "multipart/form-data",
+        "params": [
+          {
+            "id": "pair_98696be2a4fd423fa09553af923e3493",
+            "name": "profileImage",
+            "value": "",
+            "description": "Imagem de perfil do usuário",
+            "disabled": false,
+            "type": "file",
+            "fileName": ""
+          },
+          {
+            "id": "pair_a0ef333c658649ebb9447c2d045ebd42",
+            "name": "profileBannerImage",
+            "value": "",
+            "description": "Imagem de banner do perfil",
+            "disabled": false,
+            "type": "file",
+            "fileName": ""
+          }
+        ]
+      },
+      "parameters": [
+        {
+          "id": "pair_68efe33acc3e4178836fc2ca6fdfa59c",
+          "name": "",
+          "value": "",
+          "description": "",
+          "disabled": false
+        }
+      ],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "multipart/form-data"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.0"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_update_profile_header"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738030184945,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_update_profile_json_12345",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1740268600000,
+      "created": 1740268600000,
+      "url": "{{BASE_URL}}/users/:id/profile",
+      "name": "Atualizar Perfil (JSON)",
+      "description": "Atualizar perfil do usuário usando JSON (sem upload de arquivos)",
+      "method": "PUT",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"Novo Nome\",\n  \"email\": \"novo@email.com\",\n  \"phoneNumber\": \"11999999999\",\n  \"description\": \"Nova descrição do perfil\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_content_type_json_update"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_user_agent_json_update"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_json_update"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738030184944,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_326a30b058e64fc7ae102405a8cca7d4",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1739932273465,
+      "created": 1738009759160,
+      "url": "{{BASE_URL}}/auth/register",
+      "name": "Registrar",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"calvinsoares2\",\n  \"email\": \"calvinranger15@gmail.com\",\n  \"phoneNumber\": \"21992303043\",\n  \"password\": \"!Gred7142128\",\n  \"confirmPassword\": \"!Gred7142128\"\n}\n"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.0"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738009759160,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_auth_logout_12345",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1740266050000,
+      "created": 1740266050000,
+      "url": "{{BASE_URL}}/auth/logout",
+      "name": "Logout",
+      "description": "Logout com invalidação de tokens",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"refresh_token\": \"{{REFRESH_TOKEN}}\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_auth_logout_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_logout_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266050000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_auth_logout_all_12345",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1740266090000,
+      "created": 1740266090000,
+      "url": "{{BASE_URL}}/auth/logout-all",
+      "name": "Logout Todos Dispositivos",
+      "description": "Logout de todos os dispositivos (revoga todos refresh tokens)",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_auth_logout_all_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_logout_all_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266090000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_auth_validate_token_12345",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1740266095000,
+      "created": 1740266095000,
+      "url": "{{BASE_URL}}/auth/validate-token",
+      "name": "Validar Token",
+      "description": "Verificar se o token ainda é válido",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_auth_validate_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_validate_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266095000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_4f1a30c859e94269a124681096b86b8c",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1739932322073,
+      "created": 1738027723429,
+      "url": "{{BASE_URL}}/auth/login",
+      "name": "Login",
+      "description": "Login que retorna access_token e refresh_token",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n\t\"email\": \"barba.tech23@gmail.com\",\n\t\"password\": \"Barba1234@\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.0"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1737482767116.5,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_auth_refresh_token_12345",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1740266080000,
+      "created": 1740266080000,
+      "url": "{{BASE_URL}}/auth/refresh-token",
+      "name": "Refresh Token",
+      "description": "Renovar access token usando refresh token",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"refresh_token\": \"{{REFRESH_TOKEN}}\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_auth_refresh_header_1"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_auth_refresh_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266080000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_auth_change_password_12345",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1750374800000,
+      "created": 1750374800000,
+      "url": "{{BASE_URL}}/users/change-password",
+      "name": "Alterar Senha",
+      "description": "Alterar senha do usuário logado",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"currentPassword\": \"senhaAtual123\",\n  \"newPassword\": \"novaSenha123\",\n  \"confirmNewPassword\": \"novaSenha123\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_auth_change_password_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_auth_change_password_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1750374800000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "env_cfd226023b6679cee4b67797d28b6709f4e7e374",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739801169250,
+      "created": 1738009751423,
+      "name": "Base Environment",
+      "data": {
+        "BASE_URL": "http://localhost:3000/",
+        "TOKEN": "YOUR_JWT_TOKEN_HERE",
+        "REFRESH_TOKEN": "YOUR_REFRESH_TOKEN_HERE"
+      },
+      "dataPropertyOrder": null,
+      "color": null,
+      "isPrivate": false,
+      "metaSortKey": 1738009751423,
+      "environmentType": "kv",
+      "kvPairData": [
+        {
+          "id": "envPair_dce4602fd4b04578a99d85a9cbc2c5e9",
+          "name": "BASE_URL",
+          "value": "http://localhost:3000/",
+          "type": "str",
+          "enabled": true
+        },
+        {
+          "id": "envPair_token_12345678",
+          "name": "TOKEN",
+          "value": "YOUR_JWT_TOKEN_HERE",
+          "type": "str",
+          "enabled": true
+        },
+        {
+          "id": "envPair_refresh_token_12345678",
+          "name": "REFRESH_TOKEN",
+          "value": "YOUR_REFRESH_TOKEN_HERE",
+          "type": "str",
+          "enabled": true
+        }
+      ],
+      "_type": "environment"
+    },
+    {
+      "_id": "jar_cfd226023b6679cee4b67797d28b6709f4e7e374",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1738009751425,
+      "created": 1738009751425,
+      "name": "Default Jar",
+      "cookies": [],
+      "_type": "cookie_jar"
+    },
+    {
+      "_id": "req_notifications_get_12345",
+      "parentId": "fld_notifications_folder_12345",
+      "modified": 1740266000000,
+      "created": 1740266000000,
+      "url": "{{BASE_URL}}/notifications/:targetId",
+      "name": "Ver Notificações",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_notifications_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_notifications_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266000000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_notifications_read_12345",
+      "parentId": "fld_notifications_folder_12345",
+      "modified": 1740266001000,
+      "created": 1740266001000,
+      "url": "{{BASE_URL}}/notifications/:id/read",
+      "name": "Marcar como Lida",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_notifications_read_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_notifications_read_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266001000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_notifications_read_all_12345",
+      "parentId": "fld_notifications_folder_12345",
+      "modified": 1740266002000,
+      "created": 1740266002000,
+      "url": "{{BASE_URL}}/notifications/:targetId/read-all",
+      "name": "Marcar Todas como Lidas",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_notifications_read_all_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_notifications_read_all_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266002000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_notifications_delete_12345",
+      "parentId": "fld_notifications_folder_12345",
+      "modified": 1740266003000,
+      "created": 1740266003000,
+      "url": "{{BASE_URL}}/notifications/:id",
+      "name": "Deletar Notificação",
+      "description": "",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_notifications_delete_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_notifications_delete_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266003000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_tokens_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739851515240,
+      "created": 1739851515240,
+      "name": "🪙 Tokens",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515230,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_tokens_buy_12345",
+      "parentId": "fld_tokens_folder_12345",
+      "modified": 1740266010000,
+      "created": 1740266010000,
+      "url": "{{BASE_URL}}/tokens/buy",
+      "name": "Comprar Tokens",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"amount\": 100,\n  \"paymentMethod\": \"card\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_tokens_buy_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_tokens_buy_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266010000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_tokens_spend_12345",
+      "parentId": "fld_tokens_folder_12345",
+      "modified": 1740266011000,
+      "created": 1740266011000,
+      "url": "{{BASE_URL}}/tokens/spend",
+      "name": "Gastar Tokens",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"amount\": 10,\n  \"reason\": \"Item purchase\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_tokens_spend_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_tokens_spend_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266011000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_tokens_balance_12345",
+      "parentId": "fld_tokens_folder_12345",
+      "modified": 1740266012000,
+      "created": 1740266012000,
+      "url": "{{BASE_URL}}/tokens/balance",
+      "name": "Ver Saldo",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_tokens_balance_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_tokens_balance_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266012000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_tokens_transactions_12345",
+      "parentId": "fld_tokens_folder_12345",
+      "modified": 1740266013000,
+      "created": 1740266013000,
+      "url": "{{BASE_URL}}/tokens/transactions",
+      "name": "Histórico de Transações",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_tokens_transactions_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_tokens_transactions_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266013000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_store_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739851515240,
+      "created": 1739851515240,
+      "name": "🛒 Loja",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515220,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_store_list_12345",
+      "parentId": "fld_store_folder_12345",
+      "modified": 1740266020000,
+      "created": 1740266020000,
+      "url": "{{BASE_URL}}/store",
+      "name": "Listar Itens da Loja",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_store_list_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_store_list_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266020000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_store_get_item_12345",
+      "parentId": "fld_store_folder_12345",
+      "modified": 1740266021000,
+      "created": 1740266021000,
+      "url": "{{BASE_URL}}/store/:id",
+      "name": "Ver Item da Loja",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_store_get_item_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_store_get_item_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266021000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_store_purchase_12345",
+      "parentId": "fld_store_folder_12345",
+      "modified": 1740266022000,
+      "created": 1740266022000,
+      "url": "{{BASE_URL}}/store/:id/purchase",
+      "name": "Comprar Item",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"quantity\": 1\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_store_purchase_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_store_purchase_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266022000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_store_inventory_12345",
+      "parentId": "fld_store_folder_12345",
+      "modified": 1740266023000,
+      "created": 1740266023000,
+      "url": "{{BASE_URL}}/store/inventory",
+      "name": "Ver Inventário",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_store_inventory_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_store_inventory_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266023000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_chats_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739851515240,
+      "created": 1739851515240,
+      "name": "💬 Chats",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515210,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "fld_notifications_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739851515240,
+      "created": 1739851515240,
+      "name": "🔔 Notificações",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515200,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_chats_simple_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266030000,
+      "created": 1740266030000,
+      "url": "{{BASE_URL}}/chats/simple",
+      "name": "Criar Chat Simples",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"Chat Privado\",\n  \"participants\": [\"userId1\", \"userId2\"]\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chats_simple_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chats_simple_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266030000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_community_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266031000,
+      "created": 1740266031000,
+      "url": "{{BASE_URL}}/chats/community",
+      "name": "Criar Chat da Comunidade",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"Chat da Comunidade\",\n  \"communityId\": \"communityId123\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chats_community_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chats_community_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266031000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_get_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266032000,
+      "created": 1740266032000,
+      "url": "{{BASE_URL}}/chats/:id",
+      "name": "Ver Chat",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chats_get_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chats_get_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266032000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_messages_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266033000,
+      "created": 1740266033000,
+      "url": "{{BASE_URL}}/chats/:id/messages",
+      "name": "Ver Mensagens do Chat",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chats_messages_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chats_messages_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266033000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_search_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739851515240,
+      "created": 1739851515240,
+      "name": "🔍 Busca",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515190,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_search_general_12345",
+      "parentId": "fld_search_folder_12345",
+      "modified": 1740266040000,
+      "created": 1740266040000,
+      "url": "{{BASE_URL}}/search-general",
+      "name": "Busca Geral",
+      "description": "",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [
+        {
+          "id": "pair_search_query",
+          "name": "query",
+          "value": "termo de busca",
+          "description": "Termo para buscar",
+          "disabled": false
+        }
+      ],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_search_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_search_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266040000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_app_health_12345",
+      "parentId": "fld_app_folder_12345",
+      "modified": 1740266100000,
+      "created": 1740266100000,
+      "url": "{{BASE_URL}}/health",
+      "name": "Health Check",
+      "description": "Verificar status da aplicação",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_app_health_header_1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266100000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_app_root_12345",
+      "parentId": "fld_app_folder_12345",
+      "modified": 1740266101000,
+      "created": 1740266101000,
+      "url": "{{BASE_URL}}/",
+      "name": "Root / Hello",
+      "description": "Endpoint raiz da aplicação",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_app_root_header_1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266101000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_auth_forgot_password_12345",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1740266110000,
+      "created": 1740266110000,
+      "url": "{{BASE_URL}}/auth/forgot-password",
+      "name": "Esqueci a Senha",
+      "description": "Solicitar redefinição de senha",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"email\": \"user@example.com\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_auth_forgot_header_1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266110000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_auth_verify_reset_code_12345",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1740266111000,
+      "created": 1740266111000,
+      "url": "{{BASE_URL}}/auth/verify-reset-code",
+      "name": "Verificar Código de Reset",
+      "description": "Verificar código de redefinição de senha",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"email\": \"user@example.com\",\n  \"code\": \"123456\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_auth_verify_reset_header_1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266111000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_auth_verify_reset_code_12345",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1740266111000,
+      "created": 1740266111000,
+      "url": "{{BASE_URL}}/auth/verify-reset-code",
+      "name": "Verificar Código de Reset",
+      "description": "Verificar código de redefinição de senha",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"email\": \"user@example.com\",\n  \"code\": \"123456\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_auth_verify_reset_header_1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266111000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_auth_reset_password_12345",
+      "parentId": "fld_auth_folder_12345",
+      "modified": 1740266112000,
+      "created": 1740266112000,
+      "url": "{{BASE_URL}}/auth/reset-password",
+      "name": "Redefinir Senha",
+      "description": "Redefinir senha com código verificado",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"email\": \"user@example.com\",\n  \"code\": \"123456\",\n  \"newPassword\": \"newPassword123\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_auth_reset_header_1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266112000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_update_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266120000,
+      "created": 1740266120000,
+      "url": "{{BASE_URL}}/chats/:id",
+      "name": "Atualizar Chat",
+      "description": "Atualizar informações do chat",
+      "method": "PATCH",
+      "body": {
+        "mimeType": "multipart/form-data",
+        "params": [
+          {
+            "id": "pair_chat_update_name",
+            "name": "name",
+            "value": "Novo Nome do Chat",
+            "description": "",
+            "disabled": false
+          },
+          {
+            "id": "pair_chat_update_description",
+            "name": "description",
+            "value": "Nova descrição",
+            "description": "",
+            "disabled": false
+          },
+          {
+            "id": "pair_chat_update_image",
+            "name": "image",
+            "value": "",
+            "description": "",
+            "disabled": false,
+            "type": "file",
+            "fileName": ""
+          }
+        ]
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "multipart/form-data",
+          "id": "pair_chat_update_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_update_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266120000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_delete_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266121000,
+      "created": 1740266121000,
+      "url": "{{BASE_URL}}/chats/:id",
+      "name": "Deletar Chat",
+      "description": "Deletar chat (apenas admins)",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_delete_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_delete_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266121000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_join_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266122000,
+      "created": 1740266122000,
+      "url": "{{BASE_URL}}/chats/:id/join",
+      "name": "Entrar no Chat",
+      "description": "Entrar diretamente no chat",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_join_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_join_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266122000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_leave_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266123000,
+      "created": 1740266123000,
+      "url": "{{BASE_URL}}/chats/:id/leave",
+      "name": "Sair do Chat",
+      "description": "Sair do chat",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_leave_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_leave_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266123000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_members_get_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266124000,
+      "created": 1740266124000,
+      "url": "{{BASE_URL}}/chats/:id/members",
+      "name": "Ver Membros do Chat",
+      "description": "Listar membros do chat",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_members_get_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_members_get_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266124000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_members_add_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266125000,
+      "created": 1740266125000,
+      "url": "{{BASE_URL}}/chats/:id/members",
+      "name": "Adicionar Membro",
+      "description": "Adicionar membro ao chat",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"userId\": \"userId123\",\n  \"role\": \"MEMBER\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_members_add_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_members_add_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266125000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_members_remove_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266126000,
+      "created": 1740266126000,
+      "url": "{{BASE_URL}}/chats/:id/members/:userId",
+      "name": "Remover Membro",
+      "description": "Remover membro do chat",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_members_remove_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_members_remove_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266126000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_members_role_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266127000,
+      "created": 1740266127000,
+      "url": "{{BASE_URL}}/chats/:id/members/:userId/role",
+      "name": "Alterar Cargo do Membro",
+      "description": "Alterar cargo do membro no chat",
+      "method": "PATCH",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"role\": \"MODERATOR\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_role_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_role_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266127000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_join_requests_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266128000,
+      "created": 1740266128000,
+      "url": "{{BASE_URL}}/chats/join-requests",
+      "name": "Solicitar Entrada no Chat",
+      "description": "Criar solicitação para entrar no chat",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"groupChatId\": \"chatId123\",\n  \"message\": \"Gostaria de participar\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_join_request_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_join_request_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266128000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_join_requests_handle_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266129000,
+      "created": 1740266129000,
+      "url": "{{BASE_URL}}/chats/join-requests/:requestId/handle",
+      "name": "Responder Solicitação",
+      "description": "Aprovar ou rejeitar solicitação de entrada",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"approve\": true\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_handle_request_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_handle_request_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266129000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_join_requests_get_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266130000,
+      "created": 1740266130000,
+      "url": "{{BASE_URL}}/chats/:id/join-requests",
+      "name": "Ver Solicitações Pendentes",
+      "description": "Listar solicitações de entrada pendentes",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_pending_requests_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_pending_requests_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266130000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_chats_community_get_12345",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1740266131000,
+      "created": 1740266131000,
+      "url": "{{BASE_URL}}/chats/community/:communityId",
+      "name": "Ver Chats da Comunidade",
+      "description": "Listar chats de uma comunidade específica",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_chat_community_get_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_chat_community_get_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266131000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_mailer_send_12345",
+      "parentId": "fld_mailer_folder_12345",
+      "modified": 1740266140000,
+      "created": 1740266140000,
+      "url": "{{BASE_URL}}/mailer",
+      "name": "Enviar Email de Teste",
+      "description": "Enviar email de teste",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_mailer_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_mailer_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266140000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_r2_emojis_12345",
+      "parentId": "fld_r2_folder_12345",
+      "modified": 1740266150000,
+      "created": 1740266150000,
+      "url": "{{BASE_URL}}/r2/emojis",
+      "name": "Listar Emojis",
+      "description": "Listar emojis disponíveis no R2",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_r2_emojis_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_r2_emojis_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266150000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_app_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739851515240,
+      "created": 1739851515240,
+      "name": "🏠 App Principal",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515260,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "fld_mailer_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739851515240,
+      "created": 1739851515240,
+      "name": "📧 Mailer",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515180,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "fld_r2_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739851515240,
+      "created": 1739851515240,
+      "name": "☁️ R2 Storage",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515170,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "fld_security_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1739851515240,
+      "created": 1739851515240,
+      "name": "🛡️ Segurança",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515160,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_security_dashboard_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740266200000,
+      "created": 1740266200000,
+      "url": "{{BASE_URL}}/security/dashboard",
+      "name": "Dashboard de Segurança",
+      "description": "Ver dashboard com estatísticas de segurança",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_dashboard_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_dashboard_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266200000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_stats_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740266201000,
+      "created": 1740266201000,
+      "url": "{{BASE_URL}}/security/stats",
+      "name": "Estatísticas de Segurança",
+      "description": "Ver estatísticas detalhadas de segurança",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_stats_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_stats_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266201000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_blocked_ips_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740266202000,
+      "created": 1740266202000,
+      "url": "{{BASE_URL}}/security/blocked-ips",
+      "name": "Ver IPs Bloqueados",
+      "description": "Listar todos os IPs bloqueados",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_blocked_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_blocked_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266202000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_block_ip_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740266203000,
+      "created": 1740266203000,
+      "url": "{{BASE_URL}}/security/block-ip",
+      "name": "Bloquear IP",
+      "description": "Bloquear um IP específico",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"ip\": \"192.168.1.100\",\n  \"reason\": \"Atividade suspeita\",\n  \"durationSeconds\": 3600\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_block_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_block_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266203000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_logs_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740266204000,
+      "created": 1740266204000,
+      "url": "{{BASE_URL}}/security/logs",
+      "name": "Ver Logs de Segurança",
+      "description": "Ver logs de eventos de segurança",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [
+        {
+          "id": "pair_security_logs_ip",
+          "name": "ip",
+          "value": "",
+          "description": "Filtrar por IP",
+          "disabled": true
+        },
+        {
+          "id": "pair_security_logs_threat",
+          "name": "threatType",
+          "value": "",
+          "description": "Tipo de ameaça",
+          "disabled": true
+        }
+      ],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_logs_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_logs_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266204000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_health_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740266205000,
+      "created": 1740266205000,
+      "url": "{{BASE_URL}}/security/health",
+      "name": "Health Check Segurança",
+      "description": "Verificar status do sistema de segurança",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_health_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_health_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740266205000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_e58c12ec574847fb808e2557069afdd3",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1739804345988,
+      "created": 1738206870188,
+      "url": "{{BASE_URL}}/users",
+      "name": "Listar Usuários",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.0"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738206870188,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_users_me_12345",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1740268700000,
+      "created": 1740268700000,
+      "url": "{{BASE_URL}}/users/me",
+      "name": "Meu Perfil",
+      "description": "Buscar perfil do usuário autenticado",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_users_me_header_1"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_users_me_header_2"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_users_me_header_3"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738206870187,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_users_search_12345",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1740268710000,
+      "created": 1740268710000,
+      "url": "{{BASE_URL}}/users/search",
+      "name": "Buscar Usuários por Nome",
+      "description": "Buscar usuários por nome (busca parcial, case-insensitive)",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [
+        {
+          "id": "pair_users_search_name",
+          "name": "q",
+          "value": "nome_do_usuario",
+          "description": "Query de busca (mínimo 2 caracteres)",
+          "disabled": false
+        },
+        {
+          "id": "pair_users_search_page",
+          "name": "page",
+          "value": "1",
+          "description": "Número da página",
+          "disabled": false
+        },
+        {
+          "id": "pair_users_search_pagesize",
+          "name": "pageSize",
+          "value": "10",
+          "description": "Itens por página (máx 50)",
+          "disabled": false
+        },
+        {
+          "id": "pair_users_search_sortby",
+          "name": "sortBy",
+          "value": "relevance",
+          "description": "relevance | name | joinDate | activity",
+          "disabled": true
+        },
+        {
+          "id": "pair_users_search_sortorder",
+          "name": "sortOrder",
+          "value": "desc",
+          "description": "asc | desc",
+          "disabled": true
+        },
+        {
+          "id": "pair_users_search_hasprofile",
+          "name": "hasProfileImage",
+          "value": "true",
+          "description": "Filtrar por usuários com foto",
+          "disabled": true
+        }
+      ],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_users_search_header_1"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/10.3.1",
+          "id": "pair_users_search_header_2"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_users_search_header_3"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738206870186,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_users_profile_with_files_12345",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1740370000000,
+      "created": 1740370000000,
+      "url": "{{BASE_URL}}/users/:id/profile-with-files",
+      "name": "Perfil com Informações de Arquivos",
+      "description": "Obter perfil com informações sobre arquivos",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_users_profile_files_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_users_profile_files_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738206870185,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_users_remove_profile_image_12345",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1740370001000,
+      "created": 1740370001000,
+      "url": "{{BASE_URL}}/users/:id/profile/remove-image",
+      "name": "Remover Imagem de Perfil",
+      "description": "Remove a imagem de perfil do usuário",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_users_remove_profile_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_users_remove_profile_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738206870184,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_users_remove_banner_12345",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1740370002000,
+      "created": 1740370002000,
+      "url": "{{BASE_URL}}/users/:id/profile/remove-banner",
+      "name": "Remover Banner do Perfil",
+      "description": "Remove o banner do perfil do usuário",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_users_remove_banner_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_users_remove_banner_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738206870183,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_users_delete_account_12345",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1740370003000,
+      "created": 1740370003000,
+      "url": "{{BASE_URL}}/users/delete-account",
+      "name": "Deletar Conta",
+      "description": "Deletar conta do usuário logado",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"password\": \"senha_atual\",\n  \"confirmation\": \"DELETE_MY_ACCOUNT\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_users_delete_account_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_users_delete_account_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1738206870182,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_messages_folder_12345",
+      "parentId": "wrk_1434c09e1478441bb6dfaa59129fbd9f",
+      "modified": 1740370010000,
+      "created": 1740370010000,
+      "name": "💬 Mensagens Diretas",
+      "description": "Sistema completo de mensagens diretas entre usuários",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1739851515165,
+      "environmentType": "kv",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_messages_send_12345",
+      "parentId": "fld_messages_folder_12345",
+      "modified": 1740370011000,
+      "created": 1740370011000,
+      "url": "{{BASE_URL}}/messages/send",
+      "name": "Enviar Mensagem",
+      "description": "Enviar mensagem direta para outro usuário",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"receiverId\": \"uuid_do_destinatario\",\n  \"content\": \"Olá! Como você está?\",\n  \"imageUrl\": \"\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_messages_send_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_messages_send_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370011000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_messages_send_with_image_12345",
+      "parentId": "fld_messages_folder_12345",
+      "modified": 1740370012000,
+      "created": 1740370012000,
+      "url": "{{BASE_URL}}/messages/send-with-image",
+      "name": "Enviar Mensagem com Imagem",
+      "description": "Enviar mensagem com upload de imagem",
+      "method": "POST",
+      "body": {
+        "mimeType": "multipart/form-data",
+        "params": [
+          {
+            "id": "pair_messages_receiver_id",
+            "name": "receiverId",
+            "value": "uuid_do_destinatario",
+            "description": "ID do usuário destinatário",
+            "disabled": false
+          },
+          {
+            "id": "pair_messages_content",
+            "name": "content",
+            "value": "Mensagem com imagem anexa",
+            "description": "Conteúdo da mensagem (opcional se tiver imagem)",
+            "disabled": false
+          },
+          {
+            "id": "pair_messages_image",
+            "name": "image",
+            "value": "",
+            "description": "Arquivo de imagem",
+            "disabled": false,
+            "type": "file",
+            "fileName": ""
+          }
+        ]
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "multipart/form-data",
+          "id": "pair_messages_image_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_messages_image_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370012000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_messages_get_conversation_12345",
+      "parentId": "fld_messages_folder_12345",
+      "modified": 1740370013000,
+      "created": 1740370013000,
+      "url": "{{BASE_URL}}/messages/:receiverId",
+      "name": "Ver Conversa",
+      "description": "Buscar mensagens entre usuário logado e outro usuário",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [
+        {
+          "id": "pair_messages_page",
+          "name": "page",
+          "value": "1",
+          "description": "Página (padrão: 1)",
+          "disabled": false
+        },
+        {
+          "id": "pair_messages_pagesize",
+          "name": "pageSize",
+          "value": "50",
+          "description": "Itens por página (padrão: 50)",
+          "disabled": false
+        },
+        {
+          "id": "pair_messages_search",
+          "name": "search",
+          "value": "",
+          "description": "Buscar por conteúdo",
+          "disabled": true
+        },
+        {
+          "id": "pair_messages_start_date",
+          "name": "startDate",
+          "value": "",
+          "description": "Data inicial (ISO)",
+          "disabled": true
+        },
+        {
+          "id": "pair_messages_end_date",
+          "name": "endDate",
+          "value": "",
+          "description": "Data final (ISO)",
+          "disabled": true
+        }
+      ],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_messages_get_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_messages_get_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370013000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_posts_community_feed_12345",
+      "parentId": "fld_c3efc0ee30d0465499bdd03fb9ab2acc",
+      "modified": 1740370020000,
+      "created": 1740370020000,
+      "url": "{{BASE_URL}}/posts/feed/community/:communityId",
+      "name": "Feed de Comunidade Específica",
+      "description": "Ver posts de uma comunidade específica",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [
+        {
+          "id": "pair_community_feed_page",
+          "name": "page",
+          "value": "1",
+          "description": "Número da página",
+          "disabled": false
+        },
+        {
+          "id": "pair_community_feed_pagesize",
+          "name": "pageSize",
+          "value": "10",
+          "description": "Itens por página",
+          "disabled": false
+        }
+      ],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_community_feed_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_community_feed_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370020000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_communities_request_join_12345",
+      "parentId": "fld_b46f9ea3539a49ee85b0de05c5a10e93",
+      "modified": 1740370030000,
+      "created": 1740370030000,
+      "url": "{{BASE_URL}}/communities/request-to-join",
+      "name": "Solicitar Entrada na Comunidade",
+      "description": "Solicitar entrada em uma comunidade que requer aprovação",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"communityId\": \"uuid_da_comunidade\",\n  \"message\": \"Gostaria de fazer parte desta comunidade!\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_community_request_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_community_request_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370030000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_rules_post_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370100000,
+      "created": 1740370100000,
+      "url": "{{BASE_URL}}/security/rules",
+      "name": "Criar Regra de Segurança",
+      "description": "Criar nova regra de segurança",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"Anti DDoS\",\n  \"pattern\": \"rate_limit_exceeded\",\n  \"action\": \"block\",\n  \"severity\": \"high\",\n  \"enabled\": true\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_rules_post_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_rules_post_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370100000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_rules_delete_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370101000,
+      "created": 1740370101000,
+      "url": "{{BASE_URL}}/security/rules/:ruleId",
+      "name": "Deletar Regra de Segurança",
+      "description": "Remover regra de segurança existente",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_rules_delete_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_rules_delete_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370101000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_rules_toggle_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370102000,
+      "created": 1740370102000,
+      "url": "{{BASE_URL}}/security/rules/:ruleId/toggle",
+      "name": "Ativar/Desativar Regra",
+      "description": "Ativar ou desativar regra de segurança",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_toggle_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_toggle_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370102000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_watchlist_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370103000,
+      "created": 1740370103000,
+      "url": "{{BASE_URL}}/security/watchlist",
+      "name": "Ver Lista de Observação",
+      "description": "Ver IPs na lista de observação",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_watchlist_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_watchlist_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370103000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_unblock_ip_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370104000,
+      "created": 1740370104000,
+      "url": "{{BASE_URL}}/security/blocked-ips/:ip",
+      "name": "Desbloquear IP",
+      "description": "Remover IP da lista de bloqueados",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_unblock_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_unblock_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370104000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_clear_blocked_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370105000,
+      "created": 1740370105000,
+      "url": "{{BASE_URL}}/security/blocked-ips",
+      "name": "Limpar Todos IPs Bloqueados",
+      "description": "Remover todos os IPs da lista de bloqueados",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_clear_blocked_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_clear_blocked_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370105000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_clear_watchlist_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370106000,
+      "created": 1740370106000,
+      "url": "{{BASE_URL}}/security/watchlist",
+      "name": "Limpar Lista de Observação",
+      "description": "Remover todos os IPs da lista de observação",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_clear_watch_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_clear_watch_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370106000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_logs_by_ip_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370107000,
+      "created": 1740370107000,
+      "url": "{{BASE_URL}}/security/logs/by-ip/:ip",
+      "name": "Logs por IP",
+      "description": "Ver logs de segurança de um IP específico",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_logs_ip_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_logs_ip_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370107000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_analyze_ip_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370108000,
+      "created": 1740370108000,
+      "url": "{{BASE_URL}}/security/analyze-ip/:ip",
+      "name": "Analisar IP Específico",
+      "description": "Análise completa de um IP específico",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_analyze_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_analyze_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370108000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_notifications_channels_post_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370109000,
+      "created": 1740370109000,
+      "url": "{{BASE_URL}}/security/notifications/channels",
+      "name": "Criar Canal de Notificação",
+      "description": "Adicionar novo canal de notificação",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"type\": \"email\",\n  \"config\": {\n    \"recipients\": [\"admin@example.com\"],\n    \"severity\": \"high\"\n  }\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_notif_post_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_notif_post_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370109000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_notifications_channels_delete_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370110000,
+      "created": 1740370110000,
+      "url": "{{BASE_URL}}/security/notifications/channels/:type",
+      "name": "Remover Canal de Notificação",
+      "description": "Remover canal de notificação existente",
+      "method": "DELETE",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_notif_delete_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_notif_delete_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370110000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_notifications_test_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370111000,
+      "created": 1740370111000,
+      "url": "{{BASE_URL}}/security/notifications/test",
+      "name": "Testar Notificação",
+      "description": "Enviar notificação de teste",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"type\": \"email\",\n  \"message\": \"Teste de notificação de segurança\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_test_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_test_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370111000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_security_database_optimization_12345",
+      "parentId": "fld_security_folder_12345",
+      "modified": 1740370112000,
+      "created": 1740370112000,
+      "url": "{{BASE_URL}}/security/database/optimization",
+      "name": "Otimização do Banco",
+      "description": "Ver recomendações de otimização do banco de dados",
+      "method": "GET",
+      "body": {
+        "mimeType": "application/json",
+        "text": ""
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_security_db_header_1"
+        },
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TOKEN}}",
+          "id": "pair_security_db_header_2"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1740370112000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_users_by_username_20250623",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1750700000000,
+      "created": 1750700000000,
+      "url": "{{BASE_URL}}/users/by-username/calvinsoares2",
+      "name": "Buscar Perfil por Username",
+      "description": "Retorna o perfil completo de um usuário a partir do username (GET /users/by-username/:username)",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {token}",
+          "id": "pair_users_by_username_auth"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1750700000000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "responses": [
+        {
+          "statusCode": 200,
+          "body": "{\n  \"id\": \"10c1ce75-9d5b-42ba-8892-e20003f9a828\",\n  \"name\": \"calvinsoares2\",\n  \"email\": \"calvin@exemplo.com\",\n  \"phoneNumber\": null,\n  \"profileImage\": \"https://...\",\n  \"bannerImage\": null,\n  \"description\": \"...\",\n  \"isEmailConfirmed\": true,\n  \"stats\": {\n    \"postsCount\": 12,\n    \"followersCount\": 5,\n    \"followingCount\": 8\n  },\n  \"createdAt\": \"2024-06-23T14:00:00.000Z\"\n}",
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "req_messages_send_to_username_20250623",
+      "parentId": "fld_80399c04d079413e98155f9d5f035aab",
+      "modified": 1750700100000,
+      "created": 1750700100000,
+      "url": "{{BASE_URL}}/messages/send-to-username",
+      "name": "Enviar Mensagem por Username",
+      "description": "Envia mensagem direta usando username do destinatário (POST /messages/send-to-username)",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"username\": \"calvinsoares2\",\n  \"content\": \"Olá! Vamos conversar?\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {token}",
+          "id": "pair_messages_send_to_username_auth"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_messages_send_to_username_content"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1750700100000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "responses": [
+        {
+          "statusCode": 200,
+          "body": "{\n  \"senderId\": \"10c1ce75-9d5b-42ba-8892-e20003f9a828\",\n  \"receiverId\": \"uuid-do-destinatario\",\n  \"content\": \"Olá! Vamos conversar?\",\n  \"imageUrl\": null,\n  \"id\": \"msg_1750700000000_xxx\",\n  \"createdAt\": \"2025-06-23T15:00:00.000Z\",\n  \"updatedAt\": \"2025-06-23T15:00:00.000Z\"\n}",
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "req_direct_chats_20250701",
+      "parentId": "fld_messages_folder_12345",
+      "modified": 1751370000000,
+      "created": 1751370000000,
+      "url": "{{BASE_URL}}/messages/direct-chats",
+      "name": "Listar Chats Diretos",
+      "description": "Lista todos os chats diretos do usuário autenticado (preview, última mensagem, não lidas, etc)",
+      "method": "GET",
+      "body": { "mimeType": "application/json", "text": "" },
+      "parameters": [],
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" },
+        { "name": "Authorization", "value": "Bearer {{TOKEN}}" }
+      ],
+      "authentication": {},
+      "metaSortKey": -1751370000000,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request",
+      "responses": [
+        {
+          "statusCode": 200,
+          "body": "[\n  {\n    \"id\": \"chat_1\",\n    \"name\": \"João Silva\",\n    \"profileImage\": \"https://...\",\n    \"lastMessage\": {\n      \"content\": \"Oi! Tudo bem?\",\n      \"createdAt\": \"2025-07-01T12:00:00.000Z\"\n    },\n    \"unreadCount\": 2\n  }\n]",
+          "headers": [{ "name": "Content-Type", "value": "application/json" }]
+        }
+      ]
+    },
+    {
+      "_id": "req_group_chats_20250701",
+      "parentId": "fld_chats_folder_12345",
+      "modified": 1751370000001,
+      "created": 1751370000001,
+      "url": "{{BASE_URL}}/chats/group-chats",
+      "name": "Listar Chats de Grupo",
+      "description": "Lista todos os grupos de chat do usuário autenticado (preview, última mensagem, membros, etc)",
+      "method": "GET",
+      "body": { "mimeType": "application/json", "text": "" },
+      "parameters": [],
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" },
+        { "name": "Authorization", "value": "Bearer {{TOKEN}}" }
+      ],
+      "authentication": {},
+      "metaSortKey": -1751370000001,
+      "isPrivate": false,
+      "pathParameters": [],
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request",
+      "responses": [
+        {
+          "statusCode": 200,
+          "body": "[\n  {\n    \"id\": \"group_1\",\n    \"name\": \"Grupo Devs\",\n    \"imageUrl\": \"https://...\",\n    \"members\": [\n      { \"id\": \"user1\", \"name\": \"João\" },\n      { \"id\": \"user2\", \"name\": \"Maria\" }\n    ],\n    \"lastMessage\": {\n      \"content\": \"Bem-vindos!\",\n      \"createdAt\": \"2025-07-01T13:00:00.000Z\"\n    },\n    \"unreadCount\": 0\n  }\n]",
+          "headers": [{ "name": "Content-Type", "value": "application/json" }]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+package.lock.json
+
+# Arquivos de ambiente (ignorar todos exceto .env.example)
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+!.env.example
+foto.jpg
+routes-test.http
+pato-donnaut.jpg
+pica-pau.jpg
+shadow.jpg
+src/modules/firebase-notification/infraestructure/services/firebase-service-account.json

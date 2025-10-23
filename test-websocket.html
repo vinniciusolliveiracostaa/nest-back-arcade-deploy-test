@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste WebSocket - Notificações</title>
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+
+        .config-section {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        label {
+            font-weight: 600;
+            color: #333;
+            font-size: 14px;
+        }
+
+        input {
+            padding: 12px;
+            border: 2px solid #e1e4e8;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        button {
+            flex: 1;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+
+        .btn-connect {
+            background: #10b981;
+            color: white;
+        }
+
+        .btn-connect:hover {
+            background: #059669;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+        }
+
+        .btn-disconnect {
+            background: #ef4444;
+            color: white;
+        }
+
+        .btn-disconnect:hover {
+            background: #dc2626;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(239, 68, 68, 0.3);
+        }
+
+        .btn-disconnect:disabled,
+        .btn-connect:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .status-disconnected {
+            background: #fee2e2;
+            color: #dc2626;
+        }
+
+        .status-connected {
+            background: #d1fae5;
+            color: #059669;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .notifications-panel {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .panel-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e1e4e8;
+        }
+
+        .panel-title {
+            font-size: 18px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .clear-btn {
+            padding: 8px 16px;
+            background: #6b7280;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .clear-btn:hover {
+            background: #4b5563;
+        }
+
+        .notifications-list {
+            max-height: 500px;
+            overflow-y: auto;
+        }
+
+        .notification-item {
+            background: #f9fafb;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            border-left: 4px solid #667eea;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .notification-type {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #667eea;
+            color: white;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .notification-content {
+            color: #1f2937;
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+
+        .notification-time {
+            color: #6b7280;
+            font-size: 12px;
+            margin-top: 8px;
+        }
+
+        .notification-meta {
+            display: flex;
+            gap: 15px;
+            margin-top: 8px;
+            font-size: 12px;
+            color: #6b7280;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: #6b7280;
+        }
+
+        .empty-state-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-card {
+            background: #f9fafb;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 24px;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #6b7280;
+            margin-top: 5px;
+        }
+
+        .info-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .info-box-title {
+            font-weight: 600;
+            color: #92400e;
+            margin-bottom: 5px;
+        }
+
+        .info-box-content {
+            font-size: 13px;
+            color: #78350f;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔔 Teste de WebSocket - Notificações</h1>
+            
+            <div class="config-section">
+                <div class="input-group">
+                    <label>URL do Servidor</label>
+                    <input type="text" id="serverUrl" value="http://localhost:3000" placeholder="http://localhost:3000">
+                </div>
+                
+                <div class="input-group">
+                    <label>User ID</label>
+                    <input type="text" id="userId" placeholder="Digite seu User ID">
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn-connect" id="connectBtn" onclick="connect()">🔌 Conectar</button>
+                <button class="btn-disconnect" id="disconnectBtn" onclick="disconnect()" disabled>🔌 Desconectar</button>
+            </div>
+
+            <div style="margin-top: 20px;">
+                <span class="status status-disconnected" id="status">
+                    <span class="status-dot" style="background: currentColor;"></span>
+                    Desconectado
+                </span>
+            </div>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-value" id="totalCount">0</div>
+                    <div class="stat-label">Total Recebidas</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="sessionCount">0</div>
+                    <div class="stat-label">Nesta Sessão</div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-box-title">ℹ️ Como usar:</div>
+                <div class="info-box-content">
+                    1. Informe a URL do servidor e seu User ID<br>
+                    2. Clique em "Conectar"<br>
+                    3. As notificações aparecerão automaticamente em tempo real
+                </div>
+            </div>
+        </div>
+
+        <div class="notifications-panel">
+            <div class="panel-header">
+                <h2 class="panel-title">📬 Notificações Recebidas</h2>
+                <button class="clear-btn" onclick="clearNotifications()">🗑️ Limpar</button>
+            </div>
+            
+            <div class="notifications-list" id="notificationsList">
+                <div class="empty-state">
+                    <div class="empty-state-icon">📭</div>
+                    <div>Nenhuma notificação recebida ainda</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let socket = null;
+        let notificationCount = 0;
+        let sessionCount = 0;
+
+        function connect() {
+            const serverUrl = document.getElementById('serverUrl').value;
+            const userId = document.getElementById('userId').value;
+
+            if (!userId) {
+                alert('Por favor, informe o User ID');
+                return;
+            }
+
+            // Desconectar socket anterior se existir
+            if (socket) {
+                socket.disconnect();
+            }
+
+            socket = io(`${serverUrl}/notifications`, {
+                query: { userId: userId },
+                transports: ['websocket', 'polling']
+            });
+
+            socket.on('connect', () => {
+                updateStatus(true);
+                console.log('✓ Conectado ao WebSocket');
+                document.getElementById('connectBtn').disabled = true;
+                document.getElementById('disconnectBtn').disabled = false;
+            });
+
+            socket.on('disconnect', () => {
+                updateStatus(false);
+                console.log('✗ Desconectado do WebSocket');
+                document.getElementById('connectBtn').disabled = false;
+                document.getElementById('disconnectBtn').disabled = true;
+            });
+
+            socket.on('connect_error', (error) => {
+                console.error('Erro de conexão:', error);
+                alert('Erro ao conectar. Verifique a URL e tente novamente.');
+                updateStatus(false);
+            });
+
+            socket.on('notification', (data) => {
+                console.log('📬 Nova notificação:', data);
+                addNotification(data);
+                notificationCount++;
+                sessionCount++;
+                updateStats();
+            });
+        }
+
+        function disconnect() {
+            if (socket) {
+                socket.disconnect();
+                socket = null;
+            }
+        }
+
+        function updateStatus(connected) {
+            const statusEl = document.getElementById('status');
+            if (connected) {
+                statusEl.className = 'status status-connected';
+                statusEl.innerHTML = '<span class="status-dot" style="background: currentColor;"></span> Conectado';
+            } else {
+                statusEl.className = 'status status-disconnected';
+                statusEl.innerHTML = '<span class="status-dot" style="background: currentColor;"></span> Desconectado';
+            }
+        }
+
+        function addNotification(data) {
+            const list = document.getElementById('notificationsList');
+            
+            // Remover empty state se existir
+            const emptyState = list.querySelector('.empty-state');
+            if (emptyState) {
+                emptyState.remove();
+            }
+
+            const notifEl = document.createElement('div');
+            notifEl.className = 'notification-item';
+            notifEl.innerHTML = `
+                <div class="notification-type">${data.type || 'NOTIFICATION'}</div>
+                <div class="notification-content">${data.content}</div>
+                <div class="notification-meta">
+                    ${data.senderId ? `<div class="meta-item">👤 Sender: ${data.senderId.substring(0, 8)}...</div>` : ''}
+                    ${data.entityId ? `<div class="meta-item">📎 Entity: ${data.entityId.substring(0, 8)}...</div>` : ''}
+                    ${data.entityType ? `<div class="meta-item">🏷️ Type: ${data.entityType}</div>` : ''}
+                    <div class="meta-item">📖 ${data.isRead ? 'Lida' : 'Não lida'}</div>
+                </div>
+                <div class="notification-time">⏰ ${new Date(data.createdAt).toLocaleString('pt-BR')}</div>
+            `;
+            
+            list.insertBefore(notifEl, list.firstChild);
+        }
+
+        function clearNotifications() {
+            const list = document.getElementById('notificationsList');
+            list.innerHTML = `
+                <div class="empty-state">
+                    <div class="empty-state-icon">📭</div>
+                    <div>Nenhuma notificação recebida ainda</div>
+                </div>
+            `;
+            sessionCount = 0;
+            updateStats();
+        }
+
+        function updateStats() {
+            document.getElementById('totalCount').textContent = notificationCount;
+            document.getElementById('sessionCount').textContent = sessionCount;
+        }
+
+        // Carregar userId do localStorage se existir
+        window.onload = function() {
+            const savedUserId = localStorage.getItem('testUserId');
+            if (savedUserId) {
+                document.getElementById('userId').value = savedUserId;
+            }
+        };
+
+        // Salvar userId no localStorage quando alterado
+        document.getElementById('userId').addEventListener('change', function(e) {
+            localStorage.setItem('testUserId', e.target.value);
+        });
+
+        // Desconectar ao fechar a página
+        window.onbeforeunload = function() {
+            if (socket) {
+                socket.disconnect();
+            }
+        };
+    </script>
+</body>
+</html>
+

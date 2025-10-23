@@ -1,0 +1,32 @@
+# TODO: IMPLEMENTAR MONITORING - Adicionar serviços de monitoramento (Prometheus, Grafana)
+# TODO: IMPLEMENTAR BACKUP - Configurar backup automático do Redis
+# TODO: IMPLEMENTAR LOAD BALANCER - Nginx para múltiplas instâncias da app
+version: '3.8'
+
+services:
+  redis:
+    container_name: redis
+    image: redis:7-alpine
+    restart: always
+    ports:
+      - '6379:6379'
+    volumes:
+      - redis-data:/data
+    networks:
+      - easypanel
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+
+networks:
+  easypanel:
+    external: true
+
+volumes:
+  redis-data:
+    labels:
+      - 'data=true'
+  app-logs:
+    driver: local
+  uploads-data:
+    labels:
+      - 'data=true'
+  # db-data:

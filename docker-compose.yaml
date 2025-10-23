@@ -1,0 +1,76 @@
+services:
+  arcade-lunar-api:
+    container_name: arcade-lunar-api
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+      args:
+        NODE_ENV: production
+    restart: always
+    depends_on:
+      - postgres
+      - redis
+    env_file:
+      - .env.production
+    networks:
+      - easypanel
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.arcade-lunar-api.rule=Host(`api.arcadelunar.com.br`)"
+      - "traefik.http.routers.arcade-lunar-api.entrypoints=http,https"
+      - "traefik.http.routers.arcade-lunar-api.tls=true"
+      - "traefik.http.services.arcade-lunar-api.loadbalancer.server.port=3001"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    volumes:
+      - uploads-data:/arcade-lunar-api/uploads
+      - app-logs:/arcade-lunar-api/logs
+
+  postgres:
+    container_name: postgres
+    image: postgres:18-alpine
+    restart: always
+    environment:
+      POSTGRES_USER: devuser
+      POSTGRES_PASSWORD: devpassword
+      POSTGRES_DB: devdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+    networks:
+      - easypanel
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U devuser"]
+      interval: 30s
+      retries: 5
+
+  redis:
+    container_name: redis
+    image: redis:7-alpine
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - easypanel
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+
+networks:
+  easypanel:
+    external: true
+
+volumes:
+  uploads-data:
+    driver: local
+  app-logs:
+    driver: local
+  redis-data:
+    driver: local
+  pg-data:
+    driver: local

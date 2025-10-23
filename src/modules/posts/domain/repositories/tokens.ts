@@ -1,0 +1,7 @@
+export const POST_REPOSITORY_TOKEN = Symbol('PostRepository')
+export const VOTE_REPOSITORY_TOKEN = Symbol('VoteRepository')
+export const POLL_REPOSITORY_TOKEN = Symbol('PollRepository')
+export const OPTION_REPOSITORY_TOKEN = Symbol('OptionRepository')
+export const COMMENT_REPOSITORY_TOKEN = Symbol('CommentRepository')
+export const LIKE_REPOSITORY_TOKEN = Symbol('LikeRepository')
+export const IMAGE_UPLOAD_SERVICE_TOKEN = Symbol('ImageUploadService')

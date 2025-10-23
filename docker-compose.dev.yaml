@@ -1,0 +1,103 @@
+# TODO: IMPLEMENTAR MONITORING - Adicionar serviços de monitoramento (Prometheus, Grafana)
+# TODO: IMPLEMENTAR BACKUP - Configurar backup automático do Redis
+# TODO: IMPLEMENTAR LOAD BALANCER - Nginx para múltiplas instâncias da app
+version: '3.8'
+
+services:
+  arcade-lunar-api:
+    container_name: arcade-lunar-api
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: staging
+      args:
+        NODE_ENV: development
+    restart: always
+    ports:
+      - '3002:3002'
+    environment:
+      - JWT_SECRET=sjhafghjkgj@$%#$%%¨#$%#%$¨#%$&¨&*&(¨&$%¨$@¨@Q$%342542957892568726593657689379823659823654,6,36,3,6346,346,46,)
+      - NODE_ENV=development
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - DB_HOST=db
+      - DB_PORT=5432
+      - PORT=3002
+      - DB_USER=devuser
+      - DB_PASSWORD=devpassword
+      - DB_NAME=devdb
+      - REDIS_URL=redis://redis:6379
+      - DATABASE_URL=postgresql://devuser:devpassword@db:5432/devdb
+    # env_file:
+    #   - .env
+    depends_on:
+      - redis
+      - db
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:3000/health']
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+          cpus: '1.5'
+        reservations:
+          memory: 1G
+          cpus: '1'
+    # volumes:
+    #   - app-logs:/arcade-lunar-api/logs
+    #   - uploads-data:/arcade-lunar-api/uploads
+    networks:
+      - app-network
+  db:
+    container_name: db
+    image: postgres:15-alpine
+    restart: always
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_USER: devuser
+      POSTGRES_PASSWORD: devpassword
+      POSTGRES_DB: devdb
+    volumes:
+      - db-data:/var/lib/postgresql/data
+      - ./scripts/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    networks:
+      - app-network
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U devuser']
+      interval: 30s
+      timeout: 10s
+      retries: 5
+
+  redis:
+    container_name: redis
+    image: redis:7-alpine
+    restart: always
+    ports:
+      - '6380:6379'
+    volumes:
+      - redis-data:/data
+    networks:
+      - app-network
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+
+networks:
+  app-network:
+    driver: bridge
+
+volumes:
+  
+  redis-data:
+    labels:
+      - 'data=true'
+  app-logs:
+    driver: local
+  uploads-data:
+    labels:
+      - 'data=true'
+  db-data:
+  

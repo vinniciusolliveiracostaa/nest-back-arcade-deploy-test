@@ -1,0 +1,8 @@
+# Scripts de teste locais (não commitar)
+notify.sh
+test-websocket.html
+test-notifications.sh
+
+# Relatórios de teste (podem commitar se quiser documentar)
+# RESULTADO_TESTES_NOTIFICACOES.md
+# RELATORIO_FINAL_TESTES_NOTIFICACOES.md

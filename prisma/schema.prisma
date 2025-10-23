@@ -1,0 +1,489 @@
+generator client {
+  provider      = "prisma-client-js"
+  output        = "../node_modules/.prisma/client"
+  binaryTargets = ["native", "linux-musl", "debian-openssl-1.1.x", "linux-musl-openssl-3.0.x"]
+}
+
+datasource db {
+  provider          = "postgresql"
+  url               = env("DATABASE_URL")
+  shadowDatabaseUrl = env("SHADOW_DATABASE_URL")
+  relationMode      = "prisma"
+}
+
+model DeviceToken {
+  id        String   @id @default(uuid())
+  userId    String   @map("userId")
+  fcmToken  String   @unique @map("fcmToken")  // ← ADICIONE @unique
+  platform  String   @map("platform")
+  createdAt DateTime @default(now()) @map("createdAt")
+  
+  @@index([userId])
+  @@map("device_tokens")
+}
+
+model User {
+  id                    String                 @id @default(cuid())
+  name                  String
+  email                 String                 @unique
+  password              String
+  isEmailConfirmed      Boolean                @default(false) @map("is_email_confirmed")
+  verificationCode      String?                @map("verification_code")
+  profileImage          String?                @map("profile_image")
+  profileBannerImage    String?                @map("profile_banner_image")
+  communityRole         String?                @map("community_role")
+  description           String?
+  tokens                Int                    @default(0)
+  createdAt             DateTime               @default(now()) @map("created_at")
+  resetPasswordCode     String?                @map("reset_password_code")
+  resetPasswordExpires  DateTime?              @map("reset_password_expires")
+  posts                 Post[]
+  communities           Community[]            @relation("CommunityCreator")
+  communityMembers      CommunityMember[]
+  followers             Follow[]               @relation("Followed")
+  following             Follow[]               @relation("Following")
+  likes                 Like[]
+  comments              Comment[]
+  sentMessages          Message[]              @relation("SentMessages")
+  receivedMessages      Message[]              @relation("ReceivedMessages")
+  unreadCounters        ChatUnreadCounter[]    @relation("UserUnreadCounters")
+  otherUnreadCounters   ChatUnreadCounter[]    @relation("OtherUserUnreadCounters")
+  groupMessage          GroupMessage[]
+  GroupChatMember       GroupChatMember[]
+  communityJoinRequests CommunityJoinRequest[] @relation("JoinRequestUser")
+  groupChatJoinRequests GroupChatJoinRequest[] @relation("GroupJoinRequestUser")
+  Notification          Notification[]
+  Transaction           Transaction[]
+  UserItem              UserItem[]
+
+  @@index([email])
+  @@index([createdAt])
+  @@map("user")
+}
+
+model Post {
+  id          String     @id @default(cuid())
+  title       String?
+  body        String
+  userId      String     @map("user_id")
+  image       String?
+  communityId String?    @map("community_id")
+  postType    String?    @map("post_type")
+  createdAt   DateTime   @default(now()) @map("created_at")
+  updatedAt   DateTime   @updatedAt @map("updated_at")
+  textColor   String?    @map("text_color")
+  textAlign   String?    @map("text_align")
+  isItalic    Boolean?   @default(false) @map("is_italic")
+  user        User       @relation(fields: [userId], references: [id])
+  community   Community? @relation(fields: [communityId], references: [id])
+  likes       Like[]
+  comments    Comment[]
+  poll        Poll?      @relation
+
+  @@index([userId], map: "idx_post_user_id")
+  @@index([communityId], map: "idx_post_community_id")
+  @@index([createdAt], map: "idx_post_created_at")
+  @@index([postType], map: "idx_post_post_type")
+  @@map("post")
+}
+
+model Like {
+  id        String   @id @default(cuid())
+  userId    String   @map("user_id")
+  postId    String   @map("post_id")
+  createdAt DateTime @default(now()) @map("created_at")
+  user      User     @relation(fields: [userId], references: [id])
+  post      Post     @relation(fields: [postId], references: [id])
+
+  @@unique([userId, postId], map: "uq_like_user_post")
+  @@index([userId], map: "idx_like_user_id")
+  @@index([postId], map: "idx_like_post_id")
+  @@index([createdAt], map: "idx_like_created_at")
+  @@map("like")
+}
+
+model Comment {
+  id        String   @id @default(cuid())
+  content   String
+  userId    String   @map("user_id")
+  postId    String   @map("post_id")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+  user      User     @relation(fields: [userId], references: [id])
+  post      Post     @relation(fields: [postId], references: [id])
+
+  @@index([userId], map: "idx_comment_user_id")
+  @@index([postId], map: "idx_comment_post_id")
+  @@index([createdAt], map: "idx_comment_created_at")
+  @@map("comment")
+}
+
+model Community {
+  id              String                 @id @default(cuid())
+  name            String
+  description     String?
+  imageUrl        String?                @map("image_url")
+  category        String                 @default("")
+  isPublic        Boolean                @default(true) @map("is_public")
+  createdByUserId String                 @map("created_by_user_id")
+  createdAt       DateTime               @default(now()) @map("created_at")
+  updatedAt       DateTime               @updatedAt @map("updated_at")
+  createdBy       User                   @relation("CommunityCreator", fields: [createdByUserId], references: [id])
+  members         CommunityMember[]
+  posts           Post[]
+  groupChat       GroupChat[]
+  joinRequests    CommunityJoinRequest[]
+
+  @@index([createdByUserId], map: "idx_community_created_by")
+  @@index([category], map: "idx_community_category")
+  @@index([isPublic], map: "idx_community_is_public")
+  @@index([createdAt], map: "idx_community_created_at")
+  @@map("community")
+}
+
+model CommunityMember {
+  userId      String        @map("user_id")
+  communityId String        @map("community_id")
+  joinedAt    DateTime      @default(now()) @map("joined_at")
+  role        CommunityRole @default(MEMBER)
+  user        User          @relation(fields: [userId], references: [id])
+  community   Community     @relation(fields: [communityId], references: [id], onDelete: Cascade)
+
+  @@id([userId, communityId], map: "pk_community_member")
+  @@index([userId], map: "idx_cm_user_id")
+  @@index([communityId], map: "idx_cm_community_id")
+  @@index([role], map: "idx_cm_role")
+  @@index([joinedAt], map: "idx_cm_joined_at")
+  @@map("community_member")
+}
+
+model CommunityJoinRequest {
+  id          String        @id @default(cuid())
+  userId      String        @map("user_id")
+  communityId String        @map("community_id")
+  message     String?
+  createdAt   DateTime      @default(now()) @map("created_at")
+  updatedAt   DateTime      @updatedAt @map("updated_at")
+  status      RequestStatus @default(PENDING)
+  user        User          @relation("JoinRequestUser", fields: [userId], references: [id])
+  community   Community     @relation(fields: [communityId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, communityId], map: "uq_join_request_user_community")
+  @@index([userId], map: "idx_cjr_user_id")
+  @@index([communityId], map: "idx_cjr_community_id")
+  @@index([status], map: "idx_cjr_status")
+  @@index([createdAt], map: "idx_cjr_created_at")
+  @@map("community_join_request")
+}
+
+model Follow {
+  followingUserId String   @map("following_user_id")
+  followedUserId  String   @map("followed_user_id")
+  createdAt       DateTime @default(now()) @map("created_at")
+  following       User     @relation("Following", fields: [followingUserId], references: [id])
+  followed        User     @relation("Followed", fields: [followedUserId], references: [id])
+
+  @@id([followingUserId, followedUserId], map: "pk_follow")
+  @@index([followingUserId], map: "idx_follow_following")
+  @@index([followedUserId], map: "idx_follow_followed")
+  @@index([createdAt], map: "idx_follow_created_at")
+  @@map("follow")
+}
+
+model Message {
+  id         String   @id @default(cuid())
+  content    String
+  imageUrl   String?  @map("image_url")
+  senderId   String   @map("sender_id")
+  receiverId String   @map("receiver_id")
+  isRead     Boolean  @default(false) @map("is_read")
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+  sender     User     @relation("SentMessages", fields: [senderId], references: [id])
+  receiver   User     @relation("ReceivedMessages", fields: [receiverId], references: [id])
+
+  @@index([senderId, receiverId, createdAt(sort: Desc)], map: "idx_messages_conversation")
+  @@index([receiverId, isRead, createdAt(sort: Desc)], map: "idx_messages_unread")
+  @@index([senderId, createdAt(sort: Desc)], map: "idx_messages_sender")
+  @@index([receiverId, createdAt(sort: Desc)], map: "idx_messages_receiver")
+  @@index([senderId], map: "idx_messages_sender_id")
+  @@index([receiverId], map: "idx_messages_receiver_id")
+  @@index([isRead], map: "idx_messages_is_read")
+  @@index([createdAt], map: "idx_messages_created_at")
+  @@map("messages")
+}
+
+model ChatUnreadCounter {
+  userId        String    @map("user_id")
+  otherUserId   String    @map("other_user_id")
+  unreadCount   Int       @default(0) @map("unread_count")
+  lastMessageAt DateTime? @map("last_message_at")
+  user          User      @relation("UserUnreadCounters", fields: [userId], references: [id])
+  otherUser     User      @relation("OtherUserUnreadCounters", fields: [otherUserId], references: [id])
+
+  @@id([userId, otherUserId], map: "pk_chat_unread")
+  @@index([userId, unreadCount], map: "idx_unread_user_count")
+  @@index([userId, lastMessageAt(sort: Desc)], map: "idx_unread_last_message")
+  @@index([userId], map: "idx_cuc_user_id")
+  @@index([otherUserId], map: "idx_cuc_other_user_id")
+  @@index([unreadCount], map: "idx_cuc_unread_count")
+  @@index([lastMessageAt], map: "idx_cuc_last_message_at")
+  @@map("chat_unread_counters")
+}
+
+model GroupChat {
+  id           String                 @id @default(cuid())
+  name         String
+  description  String?
+  imageUrl     String?                @map("image_url")
+  communityId  String?                @map("community_id")
+  isMain       Boolean                @default(false) @map("is_main")
+  isPublic     Boolean                @default(true) @map("is_public")
+  createdAt    DateTime               @default(now()) @map("created_at")
+  updatedAt    DateTime               @updatedAt @map("updated_at")
+  community    Community?             @relation(fields: [communityId], references: [id], onDelete: Cascade)
+  messages     GroupMessage[]
+  joinRequests GroupChatJoinRequest[]
+  members      GroupChatMember[]
+
+  @@index([communityId], map: "idx_gc_community_id")
+  @@index([isMain], map: "idx_gc_is_main")
+  @@index([isPublic], map: "idx_gc_is_public")
+  @@index([createdAt], map: "idx_gc_created_at")
+  @@map("group_chat")
+}
+
+model GroupChatJoinRequest {
+  id          String        @id @default(cuid())
+  userId      String        @map("user_id")
+  groupChatId String        @map("group_chat_id")
+  message     String?
+  createdAt   DateTime      @default(now()) @map("created_at")
+  updatedAt   DateTime      @updatedAt @map("updated_at")
+  status      RequestStatus @default(PENDING)
+  user        User          @relation("GroupJoinRequestUser", fields: [userId], references: [id])
+  groupChat   GroupChat     @relation(fields: [groupChatId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, groupChatId], map: "uq_gcjr_user_group")
+  @@index([userId], map: "idx_gcjr_user_id")
+  @@index([groupChatId], map: "idx_gcjr_group_chat_id")
+  @@index([status], map: "idx_gcjr_status")
+  @@index([createdAt], map: "idx_gcjr_created_at")
+  @@map("group_chat_join_request")
+}
+
+model GroupChatMember {
+  id          String        @id @default(cuid())
+  userId      String        @map("user_id")
+  groupChatId String        @map("group_chat_id")
+  createdAt   DateTime      @default(now()) @map("created_at")
+  updatedAt   DateTime      @updatedAt @map("updated_at")
+  role        CommunityRole @default(MEMBER)
+  user        User          @relation(fields: [userId], references: [id])
+  groupChat   GroupChat     @relation(fields: [groupChatId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, groupChatId], map: "uq_gcm_user_group")
+  @@index([userId], map: "idx_gcm_user_id")
+  @@index([groupChatId], map: "idx_gcm_group_chat_id")
+  @@index([role], map: "idx_gcm_role")
+  @@index([createdAt], map: "idx_gcm_created_at")
+  @@map("group_chat_member")
+}
+
+model GroupMessage {
+  id          String    @id @default(cuid())
+  content     String
+  userId      String    @map("user_id")
+  groupChatId String    @map("group_chat_id")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+  imageUrl    String?   @map("image_url")
+  user        User      @relation(fields: [userId], references: [id])
+  groupChat   GroupChat @relation(fields: [groupChatId], references: [id], onDelete: Cascade)
+
+  @@index([userId], map: "idx_gm_user_id")
+  @@index([groupChatId], map: "idx_gm_group_chat_id")
+  @@index([createdAt], map: "idx_gm_created_at")
+  @@map("group_message")
+}
+
+model Notification {
+  id         String           @id @default(cuid())
+  content    String
+  isRead     Boolean          @default(false) @map("is_read")
+  targetId   String           @map("target_id")
+  senderId   String?          @map("sender_id")
+  entityId   String?          @map("entity_id")
+  entityType String?          @map("entity_type")
+  createdAt  DateTime         @default(now()) @map("created_at")
+  type       NotificationType
+  targetType TargetType       @map("target_type")
+  sender     User?            @relation(fields: [senderId], references: [id])
+
+  @@index([targetId, targetType], map: "idx_notification_target")
+  @@index([senderId], map: "idx_notification_sender")
+  @@index([type], map: "idx_notification_type")
+  @@index([isRead], map: "idx_notification_is_read")
+  @@index([createdAt], map: "idx_notification_created_at")
+  @@map("notification")
+}
+
+model Transaction {
+  id        String   @id @default(uuid())
+  userId    String   @map("user_id")
+  type      String
+  amount    Int
+  createdAt DateTime @default(now()) @map("created_at")
+  user      User     @relation(fields: [userId], references: [id])
+
+  @@index([userId], map: "idx_transaction_user_id")
+  @@index([type], map: "idx_transaction_type")
+  @@index([createdAt], map: "idx_transaction_created_at")
+  @@map("transaction")
+}
+
+model Item {
+  id        String     @id @default(uuid())
+  name      String     @unique
+  type      String
+  imageRef  String?    @map("image_ref")
+  price     Int
+  createdAt DateTime   @default(now()) @map("created_at")
+  users     UserItem[]
+
+  @@index([type], map: "idx_item_type")
+  @@index([price], map: "idx_item_price")
+  @@index([createdAt], map: "idx_item_created_at")
+  @@map("item")
+}
+
+model UserItem {
+  id        String   @id @default(uuid())
+  userId    String   @map("user_id")
+  itemId    String   @map("item_id")
+  createdAt DateTime @default(now()) @map("created_at")
+  user      User     @relation(fields: [userId], references: [id])
+  item      Item     @relation(fields: [itemId], references: [id])
+
+  @@index([userId], map: "idx_useritem_user_id")
+  @@index([itemId], map: "idx_useritem_item_id")
+  @@index([createdAt], map: "idx_useritem_created_at")
+  @@map("user_item")
+}
+
+model InvalidatedToken {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  userId    String   @map("user_id")
+  expiresAt DateTime @map("expires_at")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([token], map: "idx_invalidated_token")
+  @@index([expiresAt], map: "idx_invalidated_expires_at")
+  @@index([userId], map: "idx_invalidated_user_id")
+  @@map("invalidated_token")
+}
+
+model RefreshToken {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  userId    String   @map("user_id")
+  expiresAt DateTime @map("expires_at")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@index([token], map: "idx_refresh_token")
+  @@index([userId], map: "idx_refresh_user_id")
+  @@index([expiresAt], map: "idx_refresh_expires_at")
+  @@map("refresh_token")
+}
+
+model option {
+  id         String   @id @default(cuid()) @db.Uuid
+  poll_id    String   @db.Uuid
+  name       String
+  votes      Int      @default(0)
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+  poll       Poll     @relation(fields: [poll_id], references: [id])
+
+  @@index([poll_id], map: "idx_option_poll_id")
+}
+
+model payment {
+  id                  String    @id
+  user_id             String
+  amount              Float
+  currency            String    @default("BRL")
+  description         String
+  payment_method      String
+  status              String    @default("PENDING")
+  external_payment_id String?
+  metadata            Json?
+  expires_at          DateTime?
+  paid_at             DateTime?
+  created_at          DateTime  @default(now())
+  updated_at          DateTime
+
+  @@index([created_at], map: "idx_payment_created_at")
+  @@index([expires_at], map: "idx_payment_expires_at")
+  @@index([external_payment_id], map: "idx_payment_external_id")
+  @@index([status], map: "idx_payment_status")
+  @@index([user_id], map: "idx_payment_user_id")
+}
+
+model Poll {
+  id           String   @id @default(cuid()) @db.Uuid
+  multi_choice Boolean
+  created_at   DateTime @default(now()) @db.Timestamptz(6)
+  post_id      String   @unique
+  options      option[]
+  votes        Votes[]  @relation("PollVotes")
+  post         Post     @relation(fields: [post_id], references: [id])
+
+  @@map("poll")
+}
+
+model Votes {
+  id         String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  user_id    String
+  post_id    String
+  option_id  String   @db.Uuid
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+  poll_id    String
+  poll       Poll     @relation("PollVotes", fields: [poll_id], references: [id])
+
+  @@index([poll_id])
+  @@map("votes")
+}
+
+enum CommunityRole {
+  ADMIN
+  CO_ADMIN
+  MODERATOR
+  MEMBER
+}
+
+enum RequestStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum NotificationType {
+  JOIN_REQUEST
+  JOIN_APPROVED
+  JOIN_REJECTED
+  NEW_MESSAGE
+  NEW_POST
+  NEW_COMMENT
+  NEW_LIKE
+  NEW_FOLLOWER
+  NEW_COMMUNITY
+  NEW_GROUP
+}
+
+enum TargetType {
+  USER
+  COMMUNITY
+  GROUP_CHAT
+}

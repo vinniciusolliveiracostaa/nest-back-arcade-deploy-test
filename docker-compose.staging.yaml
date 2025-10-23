@@ -1,0 +1,63 @@
+# TODO: IMPLEMENTAR MONITORING - Adicionar serviços de monitoramento (Prometheus, Grafana)
+# TODO: IMPLEMENTAR BACKUP - Configurar backup automático do Redis
+# TODO: IMPLEMENTAR LOAD BALANCER - Nginx para múltiplas instâncias da app
+
+services:
+  arcade-lunar-api:
+    container_name: arcade-lunar-api
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: staging
+      args:
+        NODE_ENV: staging
+    volumes:
+      - /root/ssl:/app/ssl
+      - uploads-data:/arcade-lunar-api/uploads
+    restart: always
+    ports:
+      - '3001:3000'
+    depends_on:
+      - redis
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:3000/health']
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+          cpus: '1.5'
+        reservations:
+          memory: 1G
+          cpus: '1'
+    networks:
+      - app-network
+
+  redis:
+    container_name: redis
+    image: redis:7-alpine
+    restart: always
+    ports:
+      - '6379:6379'
+    volumes:
+      - redis-data:/data
+    networks:
+      - app-network
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+
+networks:
+  app-network:
+    driver: bridge
+
+volumes:
+  redis-data:
+    labels:
+      - 'data=true'
+  app-logs:
+    driver: local
+  uploads-data:
+    labels:
+      - 'data=true'
